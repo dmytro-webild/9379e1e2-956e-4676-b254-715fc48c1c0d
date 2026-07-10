@@ -14,10 +14,6 @@ export default function GallerySection(): React.JSX.Element {
                 title="A Curated Portfolio"
                 description="Explore the visual stories we have captured for hosts across the country."
                 items={[
-                  { title: "Detail", description: "Artisan interior finishings captured at golden hour.", href: "#", imageSrc: "http://img.b2bpic.net/free-photo/front-view-eco-cosmetics-concept_23-2148778668.jpg" },
-                  { title: "Kitchen", description: "Warm, inviting kitchen spaces designed for guests.", href: "#", imageSrc: "http://img.b2bpic.net/free-photo/people-relaxing-countryside_23-2151335862.jpg" },
-                  { title: "Bedroom", description: "Sophisticated master bedroom styling.", href: "#", imageSrc: "http://img.b2bpic.net/free-photo/white-wedding-venue-with-swimming-pool_637285-5697.jpg" },
-                  { title: "Patio", description: "Outdoor living spaces that inspire serenity.", href: "#", imageSrc: "http://img.b2bpic.net/free-photo/full-shot-happy-friends-outside_23-2149410424.jpg" },
                   { title: "Texture", description: "Close-up of high-end design textures.", href: "#", imageSrc: "http://img.b2bpic.net/free-photo/frame-opened-door-nature-background_53876-97151.jpg" },
                   { title: "Vista", description: "Broad expansive views of property setting.", href: "#", imageSrc: "http://img.b2bpic.net/free-photo/clean-bathtub-ready-selfcare-ritual_23-2149186856.jpg" },
                   { title: "Atmosphere", description: "Intentional light and shadow in interior design.", href: "#", imageSrc: "http://img.b2bpic.net/free-photo/top-view-white-cloth-fabric_23-2148827140.jpg" }
