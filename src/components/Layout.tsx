@@ -30,9 +30,8 @@ export default function Layout() {
       <SectionErrorBoundary name="footer">
         <FooterMinimal
           brand="Stay & Story"
-          copyright="© 2024 Stay & Story. All rights reserved."
+          copyright="© 2026 Stay & Story. All rights reserved."
           socialLinks={[
-            { icon: "Instagram", href: "#" },
             { icon: "Facebook", href: "#" },
             { icon: "Image", href: "#" }
           ]}
