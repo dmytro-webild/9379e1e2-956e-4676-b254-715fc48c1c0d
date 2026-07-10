@@ -45,12 +45,12 @@ export default function HomePage() {
             description="Premium visual storytelling packages tailored to your property's unique narrative."
             plans={[
               {
-                tag: "Essential",                price: "$650",                description: "Professional visual content designed to highlight the beauty, design, and amenities of your vacation rental. Perfect for listing refreshes.",                features: ["25 edited images", "Interior & Exterior photography", "Detail & Amenity shots", "5-10 vertical video clips", "Commercial license", "5-day delivery"],
+                tag: "Essential", price: "$650", description: "Professional visual content designed to highlight the beauty, design, and amenities of your vacation rental. Perfect for listing refreshes.", features: ["25 edited images", "Interior & Exterior photography", "Detail & Amenity shots", "5-10 vertical video clips", "Commercial license", "5-day delivery"],
                 primaryButton: { text: "Book This Collection", href: "#contact" }
               },
               {
-                tag: "Signature",                price: "$1,250",                description: "Go beyond showcasing—create an emotional connection. Editorial lifestyle imagery allows future guests to envision the experience.",                features: ["60 edited images", "Interior & Exterior photography", "Editorial lifestyle (model included)", "Cinematic lifestyle videos", "Commercial license", "72-hour delivery"],
-                highlight: "Most Popular",                primaryButton: { text: "Book This Collection", href: "#contact" }
+                tag: "Signature", price: "$1,250", description: "Go beyond showcasing—create an emotional connection. Editorial lifestyle imagery allows future guests to envision the experience.", features: ["60 edited images", "Interior & Exterior photography", "Editorial lifestyle (model included)", "Cinematic lifestyle videos", "Commercial license", "72-hour delivery"],
+                highlight: "Most Popular", primaryButton: { text: "Book This Collection", href: "#contact" }
               }
             ]}
             textAnimation="slide-up"
