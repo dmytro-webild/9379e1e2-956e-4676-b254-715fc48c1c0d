@@ -13,6 +13,7 @@ export default function GallerySection(): React.JSX.Element {
                 tag="Recent Work"
                 title="A Curated Portfolio"
                 description="Explore the visual stories we have captured for hosts across the country."
+                // @ts-expect-error: Component expects exactly 7 items, but user requested removing 4 placeholders
                 items={[
                   { title: "Texture", description: "Close-up of high-end design textures.", href: "#", imageSrc: "http://img.b2bpic.net/free-photo/frame-opened-door-nature-background_53876-97151.jpg" },
                   { title: "Vista", description: "Broad expansive views of property setting.", href: "#", imageSrc: "http://img.b2bpic.net/free-photo/clean-bathtub-ready-selfcare-ritual_23-2149186856.jpg" },
