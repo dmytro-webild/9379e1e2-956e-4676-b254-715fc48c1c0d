@@ -1,20 +1,27 @@
 import React from 'react';
-import AboutTestimonial from '@/components/sections/about/AboutTestimonial';
-import SectionErrorBoundary from "@/components/ui/SectionErrorBoundary";
+import ImageOrVideo from "@/components/ui/ImageOrVideo";
+import TextAnimation from "@/components/ui/TextAnimation";
 
-export default function AboutMeSection(): React.JSX.Element {
+export default function AboutMeSection() {
   return (
-    <div data-webild-section="about-me" id="about-me" id="about-me" data-section="about-me">
-      <SectionErrorBoundary name="about-me">
-        <AboutTestimonial
-          tag="About Me"
-          quote="I travel the world turning photographs into stories."
-          author="Bridgett Bowen"
-          role="Photographer & Visual Storyteller"
-          imageSrc="http://img.b2bpic.net/free-photo/young-woman-reading-bed_23-2147770189.jpg"
-          textAnimation="slide-up"
-        />
-      </SectionErrorBoundary>
-    </div>
+    <section aria-label="About Me" className="bg-background">
+      <div className="w-content-width mx-auto flex flex-col md:flex-row items-center">
+        <div className="w-full md:w-1/2">
+          <ImageOrVideo 
+            imageSrc=""
+            className="w-full h-auto rounded-lg object-cover aspect-square"
+          />
+        </div>
+        <div className="w-full md:w-1/2 flex flex-col gap-4">
+          <TextAnimation
+            text="I'm Bridgett Bowe"
+            variant="slide-up"
+            gradientText={false}
+            tag="h2"
+            className="text-4xl md:text-5xl font-bold text-foreground"
+          />
+        </div>
+      </div>
+    </section>
   );
 }
