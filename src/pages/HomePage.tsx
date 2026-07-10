@@ -12,7 +12,6 @@ import ComparisonSection from './HomePage/sections/Comparison';
 import GallerySection from './HomePage/sections/Gallery';
 import FaqSection from './HomePage/sections/Faq';
 import ContactSection from './HomePage/sections/Contact';
-import AboutMeSection from './HomePage/sections/AboutMe';
 
 export default function HomePage(): React.JSX.Element {
   return (
@@ -22,7 +21,6 @@ export default function HomePage(): React.JSX.Element {
       <ServicesSection />
       <ComparisonSection />
       <GallerySection />
-      <AboutMeSection />
       <FaqSection />
       <ContactSection />
     </>
