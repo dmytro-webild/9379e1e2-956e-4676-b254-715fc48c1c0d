@@ -20,7 +20,7 @@ export default function Layout() {
       <SectionErrorBoundary name="navbar">
         <NavbarFloatingLogo
           logo="Stay & Story"
-          logoImageSrc="https://picsum.photos/seed/logoimagesrc/800/600"
+          logoImageSrc="http://img.b2bpic.net/free-photo/sign-that-says-imagine_1122-947.jpg"
           ctaButton={{ text: "Inquire Now", href: "#contact" }}
           navItems={navItems}
         />
