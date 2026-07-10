@@ -18,8 +18,8 @@ export default function GallerySection(): React.JSX.Element {
                   { title: "Restful Retreats", description: "Peaceful bedrooms designed for comfort.", href: "#", imageSrc: "https://storage.googleapis.com/webild/users/user_3GKP9owm70yJJdfir01IANUMNzW/uploaded-1783725270219-1yiixann.jpg" },
                   { title: "Culinary Details", description: "Sleek and functional kitchen designs.", href: "#", imageSrc: "https://storage.googleapis.com/webild/users/user_3GKP9owm70yJJdfir01IANUMNzW/uploaded-1783725348855-rr7qolbs.jpg" },
                   { title: "Outdoor Oasis", description: "Beautiful exterior spaces to relax and unwind.", href: "#", imageSrc: "https://storage.googleapis.com/webild/users/user_3GKP9owm70yJJdfir01IANUMNzW/uploaded-1783725449348-k1de761p.jpg" },
-                  { title: "Texture", description: "Close-up of high-end design textures.", href: "#", imageSrc: "http://img.b2bpic.net/free-photo/frame-opened-door-nature-background_53876-97151.jpg" },
-                  { title: "Vista", description: "Broad expansive views of property setting.", href: "#", imageSrc: "http://img.b2bpic.net/free-photo/clean-bathtub-ready-selfcare-ritual_23-2149186856.jpg" },
+                  { title: "Texture", description: "Close-up of high-end design textures.", href: "#", imageSrc: "https://storage.googleapis.com/webild/users/user_3GKP9owm70yJJdfir01IANUMNzW/uploaded-1783725523321-w3ok4msf.jpg" },
+                  { title: "Vista", description: "Broad expansive views of property setting.", href: "#", imageSrc: "https://storage.googleapis.com/webild/users/user_3GKP9owm70yJJdfir01IANUMNzW/uploaded-1783725523322-rb38ts1k.jpg" },
                   { title: "Atmosphere", description: "Intentional light and shadow in interior design.", href: "#", imageSrc: "http://img.b2bpic.net/free-photo/top-view-white-cloth-fabric_23-2148827140.jpg" }
                 ]}
                 textAnimation="fade-blur"
