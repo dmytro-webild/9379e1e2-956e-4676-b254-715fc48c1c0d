@@ -13,12 +13,14 @@ import GallerySection from './HomePage/sections/Gallery';
 import FaqSection from './HomePage/sections/Faq';
 import ContactSection from './HomePage/sections/Contact';
 
-export default function HomePage(): React.JSX.Element {
+
+import WebsiteBuildingSection from './HomePage/sections/WebsiteBuilding';export default function HomePage(): React.JSX.Element {
   return (
     <>
       <HeroSection />
       <StoryIntroSection />
       <ServicesSection />
+      <WebsiteBuildingSection />
       <ComparisonSection />
       <GallerySection />
       <FaqSection />
