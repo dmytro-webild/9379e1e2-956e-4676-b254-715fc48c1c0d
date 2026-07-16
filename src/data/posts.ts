@@ -1,0 +1,17 @@
+export interface BlogPost {
+  slug: string;
+  description: string;
+  imageSrc: string;
+  title: string;
+  body: string;
+  specs: Array<{ label: string; value: string }>;
+}
+
+export const posts: BlogPost[] = [
+  {"slug":"property-focus","description":"Professional documentation of every room and feature.","imageSrc":"http://img.b2bpic.net/free-photo/young-woman-reading-bed_23-2147770189.jpg","title":"Property Focus","body":"Our Property Focus service provides a comprehensive visual inventory of your residential or commercial space. We meticulously document every room, ensuring that the layout, flow, and scale are accurately represented. By combining optimal natural lighting with professional strobe techniques, we create bright and inviting images that immediately grab attention.\n\nEvery architectural detail is captured with precision and care. We utilize specialized tilt-shift lenses to keep vertical lines perfectly straight and employ advanced color-grading to ensure finishes, textures, and materials look exactly as they do in person. This technical rigor guarantees that your property is showcased in its most authentic and appealing state.\n\nThe final deliverable is a highly polished gallery of high-resolution images ready for immediate deployment. Whether you are listing a luxury home on the market, updating a corporate portfolio, or creating a rental brochure, these photographs provide the foundational assets you need to drive engagement and close deals.","specs":[{"label":"Turnaround Time","value":"24-48 hours"},{"label":"Deliverables","value":"30-40 high-res images"},{"label":"Ideal For","value":"Real estate & architecture"},{"label":"Equipment","value":"Tilt-shift lenses"},{"label":"Retouching","value":"Perspective control"}]},
+  {"slug":"editorial-storytelling","description":"Lifestyle photography featuring models to build a complete atmosphere.","imageSrc":"http://img.b2bpic.net/free-photo/young-adult-with-transgender-scar_23-2149488850.jpg","title":"Editorial Storytelling","body":"Editorial Storytelling transcends traditional photography by weaving a compelling narrative around your brand or location. Rather than simply documenting a space, we integrate professional models, thoughtful props, and dynamic interactions to build a rich, aspirational atmosphere. This approach allows your audience to project themselves into the scene and connect with your brand on a deeply emotional level.\n\nOur production team handles every aspect of the shoot to ensure a cohesive visual story. From casting the right talent and sourcing wardrobe to on-set art direction and styling, we meticulously craft each frame. We focus on candid moments, movement, and authentic expressions, moving away from stiff poses to capture a genuine lifestyle experience.\n\nThe resulting image collection is perfect for high-impact marketing channels where mood and aesthetic are paramount. These assets are tailored for multi-channel campaigns, immersive website headers, print lookbooks, and engaging social media feeds, giving your brand a distinct and unforgettable voice.","specs":[{"label":"Pre-production","value":"Casting & mood boards"},{"label":"Deliverables","value":"20-25 hero images"},{"label":"Ideal For","value":"Brand campaigns & hospitality"},{"label":"Crew Included","value":"Photographer, stylist, assistant"},{"label":"Usage Rights","value":"Full commercial buyout"}]},
+];
+
+export function findBlogPost(slug: string): BlogPost | undefined {
+  return posts.find((x) => x.slug === slug);
+}
