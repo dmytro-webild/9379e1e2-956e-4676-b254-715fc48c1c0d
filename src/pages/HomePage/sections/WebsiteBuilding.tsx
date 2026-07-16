@@ -16,7 +16,6 @@ export default function WebsiteBuildingSection() {
             features: [
               "Custom property website",
               "Mobile-responsive design",
-              "Direct booking integration",
               "Basic SEO setup",
               "1-week turnaround"
             ],
@@ -30,7 +29,6 @@ export default function WebsiteBuildingSection() {
             features: [
               "Everything in Basic",
               "Custom branding & logo",
-              "Advanced SEO & analytics",
               "Blog & local guide setup",
               "Priority support"
             ],
